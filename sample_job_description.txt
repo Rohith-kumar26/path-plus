@@ -1,0 +1,42 @@
+Job Title: Senior Full Stack Developer (AI/ML Focus)
+Company: InnovateTech Inc.
+Location: San Francisco, CA (Hybrid)
+Salary: ,000 - ,000/year
+
+ABOUT THE ROLE
+We are looking for a passionate Senior Full Stack Developer with experience in AI/ML integration to join our growing engineering team. You will design, build, and maintain scalable web applications while embedding machine learning capabilities into our core product suite.
+
+RESPONSIBILITIES
+- Design and develop robust, scalable full-stack applications using React and Node.js
+- Integrate AI/ML models and APIs (OpenAI, Gemini, HuggingFace) into production systems
+- Build and maintain RESTful APIs and microservices architecture
+- Work with cloud platforms (AWS or GCP) to deploy and scale services
+- Collaborate with data scientists to productionize machine learning models
+- Optimize application performance and ensure high availability
+- Conduct code reviews and mentor junior engineers
+- Write unit, integration, and end-to-end tests
+
+REQUIRED QUALIFICATIONS
+- 4+ years of professional experience in full stack development
+- Strong proficiency in JavaScript/TypeScript, React.js, and Node.js
+- Experience with Python and at least one ML framework (TensorFlow, PyTorch, or scikit-learn)
+- Hands-on experience with cloud platforms: AWS or GCP
+- Solid understanding of RESTful API design and microservices
+- Experience with SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Proficiency with Docker and containerization
+- Strong understanding of CI/CD pipelines and DevOps practices
+
+PREFERRED QUALIFICATIONS
+- Experience with LangChain, vector databases (FAISS, Pinecone, Weaviate)
+- Knowledge of Kubernetes and container orchestration
+- AWS or GCP professional certification
+- Open source contributions or portfolio projects
+- Experience with Next.js or other SSR frameworks
+
+TECH STACK
+Frontend: React.js, Next.js, TypeScript
+Backend: Node.js, Python, FastAPI, Express.js
+AI/ML: OpenAI API, LangChain, HuggingFace, scikit-learn
+Cloud: AWS (EC2, S3, Lambda, RDS), GCP
+Database: PostgreSQL, MongoDB, Redis
+DevOps: Docker, Kubernetes, GitHub Actions

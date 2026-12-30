@@ -1,0 +1,70 @@
+ALEX JOHNSON
+Full Stack Developer | AI Enthusiast
+Email: alex.johnson@email.com | Phone: +1 (555) 234-5678
+LinkedIn: linkedin.com/in/alexjohnson | GitHub: github.com/alexjohnson
+Portfolio: alexjohnson.dev | Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Results-driven Full Stack Developer with 4+ years of experience building scalable web applications and AI-powered tools. Proficient in React, Node.js, Python, and cloud platforms (AWS, GCP). Passionate about leveraging machine learning to solve real-world problems. Strong track record of delivering high-quality software in fast-paced agile environments.
+
+TECHNICAL SKILLS
+Languages:       Python, JavaScript (ES6+), TypeScript, SQL, HTML5, CSS3
+Frameworks:      React.js, Next.js, Node.js, Express.js, FastAPI, Flask
+AI/ML:           TensorFlow, PyTorch, scikit-learn, Hugging Face, LangChain, OpenAI API
+Databases:       PostgreSQL, MongoDB, Redis, Firebase
+Cloud/DevOps:    AWS (EC2, S3, Lambda), GCP, Docker, Kubernetes, GitHub Actions, CI/CD
+Tools:           Git, Jira, Figma, Postman, VS Code, Linux
+
+WORK EXPERIENCE
+
+Senior Full Stack Developer
+TechNova Solutions -- San Francisco, CA | Jan 2022 - Present
+- Led development of an AI-powered customer analytics dashboard using React and FastAPI, reducing churn prediction time by 40%.
+- Architected and deployed microservices on AWS (Lambda, EC2, S3) serving 500K+ daily active users.
+- Integrated OpenAI GPT-4 API to build a natural language query interface, increasing user engagement by 28%.
+- Mentored a team of 4 junior developers, conducting weekly code reviews and technical workshops.
+- Reduced CI/CD pipeline build time by 35% through Docker optimization and caching strategies.
+- Implemented Redis caching layer that improved API response time from 800ms to 120ms.
+
+Full Stack Developer
+DataBridge Inc. -- Remote | Mar 2020 - Dec 2021
+- Built end-to-end data visualization platform with React and D3.js for enterprise clients in finance.
+- Developed RESTful APIs using Node.js/Express serving 200+ third-party integrations.
+- Migrated legacy MySQL database to PostgreSQL, improving query performance by 60%.
+- Created automated testing suite (Jest, Cypress) achieving 90% code coverage.
+- Collaborated with UX designers to implement responsive UI components used across 12 products.
+
+Junior Web Developer
+StartupHub -- Austin, TX | Jun 2019 - Feb 2020
+- Developed and maintained 5+ client websites using React and WordPress.
+- Integrated payment gateways (Stripe, PayPal) for e-commerce clients.
+- Improved page load speed by 50% through asset optimization and lazy loading.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Texas at Austin -- May 2019
+GPA: 3.8/4.0 | Dean's List (All Semesters)
+Coursework: Data Structures, Algorithms, Machine Learning, Database Systems, Software Engineering
+
+PROJECTS
+
+ResumeAI -- AI Resume Analyzer
+Built a full-stack app using React + FastAPI that analyzes resumes with Gemini AI. Integrated PDF parsing, ATS scoring, skill gap analysis, and cover letter generation. Deployed on GCP with 2,000+ active users.
+
+SmartBudget -- Personal Finance App
+Developed a budgeting app with React Native + Node.js + MongoDB. Integrated Plaid API for bank account syncing and ML model for expense categorization. Published on App Store and Play Store with 5,000+ downloads.
+
+NLPSearch -- Semantic Search Engine
+Built a semantic search engine using Python, FAISS vector database, and Sentence Transformers. Indexed 1M+ documents with sub-100ms search latency.
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate (2023)
+- Google Professional Cloud Developer (2022)
+- TensorFlow Developer Certificate - Google (2022)
+- Meta Front-End Developer Professional Certificate (2021)
+
+ACHIEVEMENTS
+- 1st Place -- HackSF 2023 (AI/ML Track) -- Built real-time sign language translator
+- Speaker -- PyConf 2023: Building Production-Ready AI APIs with FastAPI
+- Open Source Contributor -- 200+ GitHub stars on personal projects
+- Employee of the Quarter -- TechNova Solutions Q3 2023
